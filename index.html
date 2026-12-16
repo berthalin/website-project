@@ -5,21 +5,37 @@
   <body>
     <h1>Welcome to Our Website</h1>
   </body>
-    
-  <section style="background-color: #222; color: white; text-align: center; padding: 80px 20px;">
+     <nav>
+       <ul>
+         <li><a href="#">Home</a></li>
+         <li><a href="#">About</a></li>
+         <li><a href="#">Contact</a></li>
+       </ul>
+     </nav>
+
+    <section style="background-color: #222; color: white; text-align: center; padding: 80px 20px;">
       <h1>This website is about the heroes</h1>
       <p>This is a short paragraph explaining what my website is about.</p>
-  </section>  
+    </section>  
 
-  <nav>
-  <ul>
-    <li><a href="#">Home</a></li>
-    <li><a href="#">About</a></li>
-    <li><a href="#">Contact</a></li>
-  </ul>
-  </nav>
+    <section id="testimonials" style="padding: 40px 20px; background-color: #f4f4f4; text-align: center;">
+      <h2>What Our Customers Say</h2>
+      <div style="max-width: 700px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+        <blockquote style="background: white; padding: 20px; border-left: 4px solid #222; flex: 1 1 250px; margin: 0; text-align: left;">
+          <p>"Great service and super easy to work with!"</p>
+          <footer style="font-weight: bold; margin-top: 10px;">— Alex Johnson</footer>
+        </blockquote>
 
-  <section id="contact" style="padding: 40px 20px; max-width: 500px; margin: 0 auto;">
+        <blockquote style="background: white; padding: 20px; border-left: 4px solid #222; flex: 1 1 250px; margin: 0; text-align: left;">
+          <p>"Top-notch quality and fantastic support from start to finish."</p>
+          <footer style="font-weight: bold; margin-top: 10px;">— Maria Garcia</footer>
+        </blockquote>
+      </div>
+    </section>
+  
+
+
+    <section id="contact" style="padding: 40px 20px; max-width: 500px; margin: 0 auto;">
       <h2>Contact Us</h2>
       <form action="#" method="POST">
         <div style="margin-bottom: 15px;">
@@ -40,7 +56,7 @@
           Send Message
         </button>
       </form>
-   </section>  
+    </section>  
 
   <footer>
     <p>&copy; 2025 My Website</p>
